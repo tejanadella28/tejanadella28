@@ -36,10 +36,6 @@ class TejaBuilder:
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" />
 
-## 🧠 How My Agents Think
-
-<div align="center"><img width="100%" src="./assets/agent-flow.svg" alt="Animated agent pipeline" /></div>
-
 ## 🤖 Agentic AI Stack
 
 <div align="center">
